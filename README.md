@@ -16,9 +16,11 @@ PRを出すと、GitHub Copilot が課題のルーブリックに沿って、日
 1. 右上の **Fork** → **Create fork** を押す
 2. 自分のフォークで `works/w1/hello.md` を開き、鉛筆のアイコンを押してあいさつを書く
 3. **Commit changes...** を押し、**Create a new branch for this commit** を選んで、ブランチ名を `w1` にし、**Propose changes** を押す
-4. 宛先が先生のリポジトリの `main` になっているのを確かめ、タイトルを `w1-ニックネーム` にして **Create pull request** を押す
-5. 数分待つと、Copilot のレビューが付く
-6. 直すときは、左上のブランチ切り替えで `w1` を選んでから編集してコミットする。PR は作りなおさない
+4. **次に出る画面では、まだPRを出さない。** その画面の宛先は自分のフォークなので、先生に届きません
+5. 自分のフォークのトップに戻り、左上のブランチを `w1` にして、**Contribute → Open pull request** を押す
+6. 宛先（base repository）が `aretarumakan/kadai-2026` なのを確かめ、タイトルを `w1-ニックネーム` にして **Create pull request** を押す
+7. 数分待つと、Copilot のレビューが付く
+8. 直すときは、左上のブランチ切り替えで `w1` を選んでから編集してコミットする。PR は作りなおさない
 
 ### 次の課題（w2）
 
